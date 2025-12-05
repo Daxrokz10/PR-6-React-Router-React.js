@@ -4,55 +4,7 @@ const Profile = () => {
     return (
         <>
             <div>
-                {/* ***** Preloader Start ***** */}
-                <div id="js-preloader" className="js-preloader">
-                    <div className="preloader-inner">
-                        <span className="dot" />
-                        <div className="dots">
-                            <span />
-                            <span />
-                            <span />
-                        </div>
-                    </div>
-                </div>
-                {/* ***** Preloader End ***** */}
-                {/* ***** Header Area Start ***** */}
-                <header className="header-area header-sticky">
-                    <div className="container">
-                        <div className="row">
-                            <div className="col-12">
-                                <nav className="main-nav">
-                                    {/* ***** Logo Start ***** */}
-                                    <a href="index.html" className="logo">
-                                        <img src="assets/images/logo.png" alt />
-                                    </a>
-                                    {/* ***** Logo End ***** */}
-                                    {/* ***** Search End ***** */}
-                                    <div className="search-input">
-                                        <form id="search" action="#">
-                                            <input type="text" placeholder="Type Something" id="searchText" name="searchKeyword" onkeypress="handle" />
-                                            <i className="fa fa-search" />
-                                        </form>
-                                    </div>
-                                    {/* ***** Search End ***** */}
-                                    {/* ***** Menu Start ***** */}
-                                    <ul className="nav">
-                                        <li><a href="index.html">Home</a></li>
-                                        <li><a href="browse.html">Browse</a></li>
-                                        <li><a href="details.html">Details</a></li>
-                                        <li><a href="streams.html">Streams</a></li>
-                                        <li><a href="profile.html" className="active">Profile <img src="assets/images/profile-header.jpg" alt /></a></li>
-                                    </ul>
-                                    <a className="menu-trigger">
-                                        <span>Menu</span>
-                                    </a>
-                                    {/* ***** Menu End ***** */}
-                                </nav>
-                            </div>
-                        </div>
-                    </div>
-                </header>
-                {/* ***** Header Area End ***** */}
+
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12">

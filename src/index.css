@@ -1,0 +1,16 @@
+/* src/index.css — temporary test to force theme */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: #000 !important;          /* force black background */
+  color: #fff !important;                      /* readable text on dark bg */
+  font-family: 'Poppins', sans-serif !important; /* force Poppins */
+}
+
+/* optional: ensure page-content text uses white */
+.page-content, .main-banner, .most-popular, footer {
+  color: inherit;
+}
